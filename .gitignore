@@ -1,7 +1,0 @@
-﻿*.exe
-*.obj
-*.o
-*.class
-*.pyc
-__pycache__/
-
