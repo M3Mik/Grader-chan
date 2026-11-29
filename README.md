@@ -1,1 +1,4 @@
-# Grader-chan
+﻿## Grader-chan
+
+Files copied from $(System.Collections.Hashtable.src)
+
